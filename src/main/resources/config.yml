@@ -4,6 +4,14 @@ settings:
   blocked-worlds:
     - spawn
 
+hologram:
+  enabled: true
+  offset-y: 2.0
+  lines:
+    - '<#00BDFF><bold>㒛 ПРИВАТ</bold>'
+    - '<white>Владелец: <#00BDFF>%owner%'
+    - '<white>Уровень: <#00BDFF>%tier% <gray>(%size%×%size%)'
+
 tiers:
   weak:
     material: DIAMOND_ORE

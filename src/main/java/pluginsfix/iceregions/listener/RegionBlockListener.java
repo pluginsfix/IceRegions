@@ -92,6 +92,7 @@ public final class RegionBlockListener implements Listener {
         }
 
         plugin.getStorage().add(record);
+        plugin.getHologramHook().spawn(record, tier);
         plugin.getMessages().send(player, "created", Map.of(
                 "%tier%", ColorFormatter.format(tier.displayName()),
                 "%size%", String.valueOf(tier.size())
@@ -122,6 +123,7 @@ public final class RegionBlockListener implements Listener {
         event.setDropItems(false);
         event.setExpToDrop(0);
         plugin.getStorage().remove(record);
+        plugin.getHologramHook().remove(record.regionId());
         plugin.getWorldGuardHook().deleteRegion(record.world(), record.regionId());
 
         Optional<RegionTier> tierOpt = plugin.getRegionConfig().findById(record.tierId());

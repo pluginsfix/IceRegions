@@ -6,6 +6,7 @@
 /home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/domain/RegionPolicy.java
 /home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/domain/RegionRecord.java
 /home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/domain/RegionTier.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/hook/FancyHologramHook.java
 /home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/hook/WorldGuardRegionHook.java
 /home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/listener/RegionBlockListener.java
 /home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/storage/RegionStorage.java

@@ -5,6 +5,7 @@ pluginsfix/iceregions/IceRegions.class
 pluginsfix/iceregions/listener/RegionBlockListener.class
 pluginsfix/iceregions/hook/WorldGuardRegionHook.class
 pluginsfix/iceregions/domain/RegionRecord.class
+pluginsfix/iceregions/hook/FancyHologramHook.class
 pluginsfix/iceregions/domain/RegionPolicy.class
 pluginsfix/iceregions/storage/RegionStorage.class
 pluginsfix/iceregions/config/RegionConfig.class
