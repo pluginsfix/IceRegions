@@ -1,0 +1,13 @@
+pluginsfix/iceregions/domain/RegionBounds.class
+pluginsfix/iceregions/text/Messages.class
+pluginsfix/iceregions/command/IceRegionsCommand.class
+pluginsfix/iceregions/IceRegions.class
+pluginsfix/iceregions/listener/RegionBlockListener.class
+pluginsfix/iceregions/hook/WorldGuardRegionHook.class
+pluginsfix/iceregions/domain/RegionRecord.class
+pluginsfix/iceregions/domain/RegionPolicy.class
+pluginsfix/iceregions/storage/RegionStorage.class
+pluginsfix/iceregions/config/RegionConfig.class
+pluginsfix/iceregions/text/ColorFormatter.class
+pluginsfix/iceregions/config/ItemFactory.class
+pluginsfix/iceregions/domain/RegionTier.class

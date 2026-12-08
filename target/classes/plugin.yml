@@ -1,0 +1,25 @@
+name: IceRegions
+version: 1.0.0
+main: pluginsfix.iceregions.IceRegions
+api-version: '1.21'
+folia-supported: true
+depend:
+  - WorldGuard
+
+commands:
+  iceregions:
+    description: Управление блоками привата
+    usage: /iceregions <add|remove|info|list|give|reload>
+    aliases:
+      - ps
+      - rgblock
+      - regionblock
+    permission: iceregions.use
+
+permissions:
+  iceregions.use:
+    default: true
+  iceregions.admin:
+    default: op
+  iceregions.bypass.limit:
+    default: op

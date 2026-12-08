@@ -1,0 +1,13 @@
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/IceRegions.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/command/IceRegionsCommand.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/config/ItemFactory.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/config/RegionConfig.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/domain/RegionBounds.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/domain/RegionPolicy.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/domain/RegionRecord.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/domain/RegionTier.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/hook/WorldGuardRegionHook.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/listener/RegionBlockListener.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/storage/RegionStorage.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/text/ColorFormatter.java
+/home/antigravity/IceRegions/src/main/java/pluginsfix/iceregions/text/Messages.java

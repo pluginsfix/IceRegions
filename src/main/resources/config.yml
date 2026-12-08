@@ -1,0 +1,61 @@
+settings:
+  max-regions-per-player: 3
+  require-pdc: true
+  blocked-worlds:
+    - spawn
+
+tiers:
+  weak:
+    material: DIAMOND_ORE
+    radius: 3
+    max-members: 3
+    display-name: '&#00BDFF&l㒛 &fСлабый регион &7(7×7)'
+    lore:
+      - '&7Поставьте этот блок, чтобы создать'
+      - '&7приват размером &#00BDFF7×7 &7блоков.'
+      - '&7Лимит участников: &#00BDFF3'
+  medium:
+    material: EMERALD_ORE
+    radius: 5
+    max-members: 5
+    display-name: '&#00BDFF&l㒛 &fСредний регион &7(11×11)'
+    lore:
+      - '&7Поставьте этот блок, чтобы создать'
+      - '&7приват размером &#00BDFF11×11 &7блоков.'
+      - '&7Лимит участников: &#00BDFF5'
+  strong:
+    material: GOLD_BLOCK
+    radius: 7
+    max-members: 7
+    display-name: '&#00BDFF&l㒛 &fКрепкий регион &7(15×15)'
+    lore:
+      - '&7Поставьте этот блок, чтобы создать'
+      - '&7приват размером &#00BDFF15×15 &7блоков.'
+      - '&7Лимит участников: &#00BDFF7'
+  powerful:
+    material: DIAMOND_BLOCK
+    radius: 10
+    max-members: 10
+    display-name: '&#00BDFF&l㒛 &fМощный регион &7(21×21)'
+    lore:
+      - '&7Поставьте этот блок, чтобы создать'
+      - '&7приват размером &#00BDFF21×21 &7блоков.'
+      - '&7Лимит участников: &#00BDFF10'
+  elite:
+    material: EMERALD_BLOCK
+    radius: 13
+    max-members: 15
+    display-name: '&#00BDFF&l㒛 &fЭлитный регион &7(27×27)'
+    lore:
+      - '&7Поставьте этот блок, чтобы создать'
+      - '&7приват размером &#00BDFF27×27 &7блоков.'
+      - '&7Лимит участников: &#00BDFF15'
+  legendary:
+    material: NETHERITE_BLOCK
+    radius: 17
+    max-members: 25
+    display-name: '&#00BDFF&l㒛 &fЛегендарный регион &7(35×35)'
+    lore:
+      - '&7Самый большой приват на сервере!'
+      - '&7Размер региона: &#00BDFF35×35 &7блоков.'
+      - '&7Лимит участников: &#00BDFF25'
